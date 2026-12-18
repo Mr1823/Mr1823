@@ -14,7 +14,7 @@
 - 🔭 Currently building: **RageRadar** — an AI-native B2B SaaS platform that scores brand sentiment with a "Rage Index," as part of **Straw Labs Genesis Cohort 01**
 - 💼 Interned at **Lamda Tech Softics**
 - 🎯 Targeting: **Software Developer role at Zoho**
-- 🌱 Currently sharpening: **DSA** (90-day "Curious Freaks" tracker) and the AI/ML ecosystem
+- 🌱 Currently sharpening: **DSA** (pattern-first, Python) and **agentic AI** — LangGraph, tool calling, agent testing
 - 🧘 Grounded in Stoic philosophy — I build things that mean something, not just things that demo well
 - 📍 Tamil Nadu, India
 
@@ -66,6 +66,10 @@
 
 | Project | Description | Tech Stack |
 |---|---|---|
+| 🧠 **GitContext** | Local-first RAG developer copilot that answers codebase questions with cited evidence from code, docs and git history | Python, RAG, LLM |
+| 🛰️ **OCRA-SIH** | Multi-agent marine intelligence for Smart India Hackathon (ISRO) — satellite EO + weather → fishing-zone and safety advice | Python, Agents |
+| 🐾 **Desky** | ESP8266 desk companion pet with dual OLED animated face/dashboard, RFID mode switching and hydration reminders | C++, ESP8266, OLED |
+| 🎹 **3D Portfolio** | Interactive portfolio with a Spline 3D keyboard where each keycap is a skill | Next.js 16, React 19, TypeScript |
 | 🔥 **RageRadar** | B2B SaaS platform that aggregates frustrated customer reviews (Reddit, App Store, Google Play, YouTube, news) and scores brands with a 0–100 "Rage Index," backed by a full AI intelligence layer (query planner, emotion engine, LLM insights, chat interface) | React, Node.js, Supabase, HuggingFace, Claude |
 | 🎨 **AirPlay** | Real-time, gesture-controlled virtual drawing system with a webcam pipeline, mini-game puzzle mode, and Flask-based web streaming | Python, OpenCV, Flask |
 | 💰 **Kanakku Pulla** | Android personal finance tracker for Tamil college students — SMS auto-parsing, NPCI-based deduplication, GPay-style dialpad, multi-bank support | Java, Android, Room DB |
